@@ -674,7 +674,7 @@ sc = function(g){
   var e = _sc0(g), q = qTabla(g);
   if (!q || (!q.extraS.length && !q.extraC.length && !q.extraD.length)) return e;
   var k = g.id + '|' + S.flags[g.id].join('') + '|' + claveAct(g);
-  if (!AUGC[k]) { var a = {}; for (var p in e) a[p] = e[p]; a.si = e.si.concat(q.extraS); a.co = e.co.concat(q.extraC); a.cd = (e.cd || []).concat(q.extraD); a._orig = e; AUGC[k] = a; }
+  if (!AUGC[k]) { var a = {}; for (var p in e) a[p] = e[p]; a.si = e.si; a.co = e.co; a.cd = (e.cd || []).concat(q.extraD); a._orig = e; AUGC[k] = a; }
   return AUGC[k];
 };
 // las etiquetas FUERTE / Recomendada de las filas de spread, total, ganador y de las lineas de props se siguen leyendo de la lista ORIGINAL del escenario en pantalla
